@@ -1,0 +1,14 @@
+# Thư mục thư viện cài từ npm
+node_modules/
+
+# Biến môi trường chứa thông tin bí mật
+.env
+
+# File tạm khi ghi dữ liệu JSON an toàn & cấu hình deploy cục bộ
+data/*.tmp
+.netlify/
+
+# File log và hệ điều hành
+*.log
+.DS_Store
+Thumbs.db

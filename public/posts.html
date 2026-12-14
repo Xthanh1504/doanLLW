@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Bài viết cộng đồng - GameHub</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<nav id="nav"></nav>
+<main>
+  <header class="page-head">
+    <div>
+      <h1>Chia sẻ kinh nghiệm &amp; hướng dẫn</h1>
+      <p class="page-head-sub">Thảo luận chiến thuật, tối ưu cấu hình, mẹo vượt màn và kinh nghiệm chơi cùng cộng đồng GameHub.</p>
+    </div>
+    <span id="postsTotalMeta" class="muted mono-meta"></span>
+  </header>
+
+  <div class="split-layout">
+    <section class="split-feed" aria-labelledby="feedHeading">
+      <h2 id="feedHeading" class="section-title feed-heading">Bài viết mới nhất</h2>
+      <p class="error" id="postsAlert" role="alert"></p>
+      <div id="posts" aria-live="polite">
+        <p class="muted">Đang tải bài viết...</p>
+      </div>
+    </section>
+
+    <aside class="split-sidebar" aria-label="Đăng bài viết mới">
+      <form id="postForm" class="card composer-card" novalidate>
+        <h2>Đăng bài viết mới</h2>
+        <p class="muted" id="postAuthHint"></p>
+
+        <div class="field-group">
+          <label for="title">Tiêu đề bài viết</label>
+          <input id="title" class="full-width" aria-label="Tiêu đề bài viết" placeholder="Ví dụ: Mẹo tối ưu FPS khi chơi..." required>
+        </div>
+
+        <div class="field-group">
+          <label for="content">Nội dung chia sẻ</label>
+          <textarea id="content" aria-label="Nội dung hướng dẫn, mẹo chơi hoặc chia sẻ kinh nghiệm" placeholder="Nội dung hướng dẫn, mẹo chơi hoặc chia sẻ kinh nghiệm..." required></textarea>
+        </div>
+
+        <p class="error" id="err" role="alert"></p>
+        <p class="success" id="ok" role="status"></p>
+        <button id="post" type="submit" class="full-width">Đăng bài</button>
+      </form>
+
+      <div class="community-guidelines">
+        <h3>Lưu ý khi viết bài</h3>
+        <ul>
+          <li>Nêu rõ tên trò chơi ở tiêu đề để mọi người dễ tìm kiếm.</li>
+          <li>Tôn trọng góp ý của thành viên khác, tránh ngôn từ công kích.</li>
+          <li>Không chia sẻ liên kết quảng cáo hoặc nội dung không liên quan đến game.</li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</main>
+<script src="/js/common.js"></script>
+<script src="/js/posts.js"></script>
+</body>
+</html>

@@ -1,0 +1,1456 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "$2a$10$6MhmuRaeE9EpjpHuqJZrFezXfeQA6ViCFpOkIExYNJ8erNP0JYywW",
+      "role": "admin",
+      "createdAt": "2026-12-09T07:53:25.906Z"
+    },
+    {
+      "id": 2,
+      "username": "Xthanh154",
+      "password": "$2a$10$aiSHKc2B5V0qW1SmjhtVnelcSp.HlVk6DXEJiFUMkZWVrTXIUftDS",
+      "role": "user",
+      "createdAt": "2026-12-09T07:55:38.104Z"
+    },
+    {
+      "id": 3,
+      "username": "gamer_minh",
+      "password": "$2a$10$lPdhn7ORvCy1vQBcu4nlY.2QAoDIf4e/1DyRz9kUX3cml6Xx31Xpy",
+      "role": "user",
+      "createdAt": "2026-12-04T08:20:27.154Z"
+    },
+    {
+      "id": 4,
+      "username": "linh_rpg",
+      "password": "$2a$10$WElVVVvt3M45E96ZuUZW9.LMtYCpIWiGS7xgqECWMdaFeq1A48gAO",
+      "role": "user",
+      "createdAt": "2026-12-04T08:20:27.220Z"
+    },
+    {
+      "id": 5,
+      "username": "Xthanh1504",
+      "password": "$2a$10$JALWOxF4Q2lmoGKfcJ/Ki.DYZ/petaHVKuC2.nMJPGqc/rHLeqpTa",
+      "role": "user",
+      "createdAt": "2026-12-09T08:33:19.013Z"
+    },
+    {
+      "id": 6,
+      "username": "tuan_fps",
+      "password": "$2a$10$1ClCuvgzwSCz8MfEN5y2leQeMMAtfCLjZvCnxI1V6kVHXj3Ea1FnS",
+      "role": "user",
+      "createdAt": "2026-12-03T10:15:00.000Z"
+    },
+    {
+      "id": 7,
+      "username": "vy_indie",
+      "password": "$2a$10$n5CvB3GOXpjbaVdIgITrg..paGuidPSwg.zeVZo4yN20Zz.y5uZne",
+      "role": "user",
+      "createdAt": "2026-12-04T14:30:00.000Z"
+    },
+    {
+      "id": 8,
+      "username": "khanh_souls",
+      "password": "$2a$10$KUtjwaQsluUkAbPTL43GFeGY7CqK12z0dLcQnbJ4YVNkCbViESTdy",
+      "role": "user",
+      "createdAt": "2026-12-05T19:45:00.000Z"
+    },
+    {
+      "id": 9,
+      "username": "dat_racing",
+      "password": "$2a$10$qVejWUJ0qwIlkmh89hPY/eltP.g6WkUWu9Sqdn18cYBfjAVR2QJ7O",
+      "role": "user",
+      "createdAt": "2026-12-06T09:10:00.000Z"
+    },
+    {
+      "id": 10,
+      "username": "nam_coop",
+      "password": "$2a$10$IbzMrPEQ/ujbioMftgoqyew2wYCLHGB3zwD9GfiG06dFC09CBA85C",
+      "role": "user",
+      "createdAt": "2026-12-07T20:05:00.000Z"
+    }
+  ],
+  "games": [
+    {
+      "id": 1,
+      "name": "The Witcher 3",
+      "genre": "RPG",
+      "platform": "PC",
+      "year": 2015,
+      "description": "Game nhập vai thế giới mở về thợ săn quái vật Geralt.",
+      "cover": "/images/games/the-witcher-3.webp"
+    },
+    {
+      "id": 2,
+      "name": "Hades",
+      "genre": "Roguelike",
+      "platform": "PC",
+      "year": 2020,
+      "description": "Roguelike hành động, thoát khỏi địa ngục của thần Hades.",
+      "cover": "/images/games/hades.webp"
+    },
+    {
+      "id": 3,
+      "name": "God of War",
+      "genre": "Action",
+      "platform": "PlayStation",
+      "year": 2018,
+      "description": "Kratos và con trai Atreus trong thế giới thần thoại Bắc Âu.",
+      "cover": "/images/games/god-of-war.webp"
+    },
+    {
+      "id": 4,
+      "name": "Stardew Valley",
+      "genre": "Simulation",
+      "platform": "Switch",
+      "year": 2016,
+      "description": "Mô phỏng nông trại thư giãn.",
+      "cover": "/images/games/stardew-valley.webp"
+    },
+    {
+      "id": 6,
+      "name": "Elden Ring",
+      "genre": "RPG",
+      "platform": "PC",
+      "year": 2022,
+      "description": "Nhập vai hành động thế giới mở đầy thử thách tại Vùng Đất Giữa.",
+      "cover": "/images/games/elden-ring.webp"
+    },
+    {
+      "id": 7,
+      "name": "Valorant",
+      "genre": "FPS",
+      "platform": "PC",
+      "year": 2020,
+      "description": "Bắn súng chiến thuật 5v5 kết hợp kỹ năng đặc vụ độc đáo.",
+      "cover": "/images/games/valorant.webp"
+    },
+    {
+      "id": 10,
+      "name": "Cyberpunk 2077",
+      "genre": "RPG",
+      "platform": "PC",
+      "year": 2020,
+      "description": "Thế giới tương lai Night City rực rỡ và cốt truyện đậm chất điện ảnh.",
+      "cover": "/images/games/cyberpunk-2077.webp"
+    },
+    {
+      "id": 13,
+      "name": "Black Myth: Wukong",
+      "genre": "Action RPG",
+      "platform": "PC",
+      "year": 2024,
+      "description": "Tựa game hành động nhập vai lấy cảm hứng từ Tây Du Ký với đồ họa ấn tượng và những trận đấu trùm thử thách.",
+      "cover": "/images/games/black-myth-wukong.webp"
+    },
+    {
+      "id": 14,
+      "name": "Sekiro: Shadows Die Twice",
+      "genre": "Action",
+      "platform": "PC",
+      "year": 2019,
+      "description": "Hành động phiêu lưu lấy bối cảnh Nhật Bản thời Chiến Quốc, nổi bật với cơ chế đỡ đòn kiếm thuật đòi hỏi độ chính xác cao.",
+      "cover": "/images/games/sekiro-shadows-die-twice.webp"
+    },
+    {
+      "id": 15,
+      "name": "Red Dead Redemption 2",
+      "genre": "Action",
+      "platform": "PlayStation",
+      "year": 2018,
+      "description": "Siêu phẩm hành động phiêu lưu thế giới mở tái hiện nước Mỹ cuối thế kỷ 19 qua hành trình của Arthur Morgan và băng Van der Linde.",
+      "cover": "/images/games/red-dead-redemption-2.webp"
+    },
+    {
+      "id": 16,
+      "name": "The Legend of Zelda: Ocarina of Time",
+      "genre": "Adventure",
+      "platform": "Nintendo 64",
+      "year": 1998,
+      "description": "Huyền thoại phiêu lưu hành động theo chân Link khám phá vương quốc Hyrule, giải đố hầm ngục và ngăn chặn Ganondorf.",
+      "cover": "/images/games/the-legend-of-zelda-ocarina-of-time.webp"
+    },
+    {
+      "id": 17,
+      "name": "World War Z",
+      "genre": "Shooter",
+      "platform": "PC",
+      "year": 2019,
+      "description": "Bắn súng góc nhìn thứ ba phối hợp 4 người đối mặt những đợt zombie khổng lồ trên khắp các thành phố lớn.",
+      "cover": "/images/games/world-war-z.webp"
+    },
+    {
+      "id": 18,
+      "name": "Grand Theft Auto VI",
+      "genre": "Action",
+      "platform": "PlayStation",
+      "year": 2026,
+      "description": "Tựa game hành động thế giới mở của Rockstar Games lấy bối cảnh bang Leonida và Vice City xoay quanh hai nhân vật Lucia và Jason.",
+      "cover": "/images/games/grand-theft-auto-vi.webp"
+    },
+    {
+      "id": 19,
+      "name": "Phantom Blade Zero",
+      "genre": "Action RPG",
+      "platform": "PlayStation",
+      "year": 2026,
+      "description": "Hành động nhập vai võ hiệp tốc độ cao kết hợp phong cách kung-fu mãn nhãn trong thế giới kỳ ảo u tối.",
+      "cover": "/images/games/phantom-blade-zero.webp"
+    },
+    {
+      "id": 20,
+      "name": "Resident Evil Requiem",
+      "genre": "Horror",
+      "platform": "PC",
+      "year": 2026,
+      "description": "Phần game kinh dị sinh tồn thuộc thương hiệu Resident Evil phát hành năm 2026 trên PC và console thế hệ mới.",
+      "cover": "/images/games/resident-evil-requiem.webp"
+    },
+    {
+      "id": 21,
+      "name": "007 First Light",
+      "genre": "Action",
+      "platform": "PC",
+      "year": 2026,
+      "description": "Trò chơi hành động điệp viên kể về những nhiệm vụ đầu tiên giúp James Bond giành được mật danh 007.",
+      "cover": "/images/games/007-first-light.webp"
+    },
+    {
+      "id": 22,
+      "name": "Honor of Kings",
+      "genre": "MOBA",
+      "platform": "Mobile",
+      "year": 2024,
+      "description": "Đấu trường MOBA 5v5 nổi tiếng trên di động phát hành toàn cầu năm 2024 (bản gốc ra mắt năm 2015) với dàn tướng đa dạng.",
+      "cover": "/images/games/honor-of-kings.webp"
+    },
+    {
+      "id": 23,
+      "name": "Clair Obscur: Expedition 33",
+      "genre": "RPG",
+      "platform": "PC",
+      "year": 2025,
+      "description": "Game nhập vai theo lượt kết hợp cơ chế phản xạ thời gian thực cùng phong cách mỹ thuật giả tưởng độc đáo.",
+      "cover": "/images/games/clair-obscur-expedition-33.webp"
+    },
+    {
+      "id": 24,
+      "name": "Call of Duty: Modern Warfare 4",
+      "genre": "FPS",
+      "platform": "PC",
+      "year": 2026,
+      "description": "Phần game bắn súng góc nhìn thứ nhất thuộc loạt Modern Warfare phát hành năm 2026 trên PC và console thế hệ mới.",
+      "cover": "/images/games/call-of-duty-modern-warfare-4.webp"
+    },
+    {
+      "id": 25,
+      "name": "EA SPORTS FC 27",
+      "genre": "Sports",
+      "platform": "PC",
+      "year": 2026,
+      "description": "Tựa game mô phỏng bóng đá của EA Sports phát hành năm 2026 với hệ thống giải đấu, câu lạc bộ và lối chơi cải tiến.",
+      "cover": "/images/games/ea-sports-fc-27.webp"
+    },
+    {
+      "id": 26,
+      "name": "Forza Horizon 6",
+      "genre": "Racing",
+      "platform": "PC",
+      "year": 2026,
+      "description": "Game đua xe thế giới mở lấy bối cảnh Nhật Bản với những cung đường đa dạng từ đô thị tới đèo núi Phú Sĩ.",
+      "cover": "/images/games/forza-horizon-6.webp"
+    },
+    {
+      "id": 27,
+      "name": "Marvel's Spider-Man 2",
+      "genre": "Action",
+      "platform": "PlayStation",
+      "year": 2023,
+      "description": "Siêu phẩm hành động phiêu lưu nơi Peter Parker và Miles Morales cùng bảo vệ New York trước những mối đe dọa mới.",
+      "cover": "/images/games/marvels-spider-man-2.webp"
+    },
+    {
+      "id": 28,
+      "name": "Silent Hill: Townfall",
+      "genre": "Horror",
+      "platform": "PC",
+      "year": 2026,
+      "description": "Phần game kinh dị tâm lý sinh tồn góc nhìn thứ nhất trong vũ trụ Silent Hill do Screen Burn Interactive phát triển và Konami phát hành năm 2026.",
+      "cover": "/images/games/silent-hill-townfall.webp"
+    },
+    {
+      "id": 29,
+      "name": "Assassin's Creed Shadows",
+      "genre": "Action RPG",
+      "platform": "PC",
+      "year": 2025,
+      "description": "Phiêu lưu hành động nhập vai lấy bối cảnh Nhật Bản thời phong kiến, theo chân nữ nhẫn giả Naoe và võ sĩ đạo Yasuke.",
+      "cover": "/images/games/assassins-creed-shadows.webp"
+    }
+  ],
+  "reviews": [
+    {
+      "id": 1,
+      "gameId": 1,
+      "userId": 2,
+      "username": "Xthanh154",
+      "rating": 8,
+      "content": "haytty",
+      "createdAt": "2026-12-09T07:55:44.358Z"
+    },
+    {
+      "id": 2,
+      "gameId": 1,
+      "userId": 4,
+      "username": "linh_rpg",
+      "rating": 10,
+      "content": "Cốt truyện xuất sắc, nhiệm vụ phụ được chăm chút như phim.",
+      "createdAt": "2026-12-05T08:20:27.220Z"
+    },
+    {
+      "id": 3,
+      "gameId": 1,
+      "userId": 3,
+      "username": "gamer_minh",
+      "rating": 9,
+      "content": "Bản đồ rộng lớn, hệ thống Gwent gây nghiện.",
+      "createdAt": "2026-12-06T08:20:27.220Z"
+    },
+    {
+      "id": 4,
+      "gameId": 2,
+      "userId": 3,
+      "username": "gamer_minh",
+      "rating": 9,
+      "content": "Nhịp combat mượt mà, mỗi lần chơi lại có hội thoại mới.",
+      "createdAt": "2026-12-05T08:20:27.220Z"
+    },
+    {
+      "id": 5,
+      "gameId": 2,
+      "userId": 4,
+      "username": "linh_rpg",
+      "rating": 9,
+      "content": "Nhạc nền cháy và tạo hình nhân vật rất có cá tính.",
+      "createdAt": "2026-12-07T08:20:27.220Z"
+    },
+    {
+      "id": 6,
+      "gameId": 3,
+      "userId": 3,
+      "username": "gamer_minh",
+      "rating": 10,
+      "content": "Hành trình của Kratos và Atreus quá cảm xúc, đồ họa đỉnh.",
+      "createdAt": "2026-12-06T08:20:27.220Z"
+    },
+    {
+      "id": 7,
+      "gameId": 4,
+      "userId": 4,
+      "username": "linh_rpg",
+      "rating": 9,
+      "content": "Chơi giải trí nhẹ nhàng sau giờ học rất thư giãn.",
+      "createdAt": "2026-12-07T08:20:27.220Z"
+    },
+    {
+      "id": 9,
+      "gameId": 6,
+      "userId": 3,
+      "username": "gamer_minh",
+      "rating": 10,
+      "content": "Khám phá tự do, đánh boss căng thẳng nhưng cực kỳ đã tay.",
+      "createdAt": "2026-12-08T08:20:27.220Z"
+    },
+    {
+      "id": 10,
+      "gameId": 7,
+      "userId": 3,
+      "username": "gamer_minh",
+      "rating": 8,
+      "content": "Đòi hỏi phối hợp đồng đội và kiểm soát tâm bắn tốt.",
+      "createdAt": "2026-12-08T08:20:27.220Z"
+    },
+    {
+      "id": 11,
+      "gameId": 1,
+      "userId": 5,
+      "username": "Xthanh1504",
+      "rating": 10,
+      "content": "hh",
+      "createdAt": "2026-12-09T12:33:29.078Z",
+      "updatedAt": "2026-12-09T12:33:42.587Z"
+    },
+    {
+      "id": 12,
+      "gameId": 3,
+      "userId": 5,
+      "username": "Xthanh1504",
+      "rating": 6,
+      "content": "",
+      "createdAt": "2026-12-09T12:33:51.671Z"
+    },
+    {
+      "id": 13,
+      "gameId": 19,
+      "userId": 5,
+      "username": "Xthanh1504",
+      "rating": 10,
+      "content": "",
+      "createdAt": "2026-12-09T12:34:00.193Z"
+    },
+    {
+      "id": 14,
+      "gameId": 6,
+      "userId": 5,
+      "username": "Xthanh1504",
+      "rating": 8,
+      "content": "",
+      "createdAt": "2026-12-09T12:34:06.427Z"
+    },
+    {
+      "id": 15,
+      "gameId": 1,
+      "userId": 8,
+      "username": "khanh_souls",
+      "rating": 7,
+      "content": "Cốt truyện đỉnh cao thật nhưng cơ chế chặt chém và cưỡi ngựa Roach đôi lúc khá cứng, người mới dễ thấy nhịp đầu game hơi dài dòng.",
+      "createdAt": "2026-12-11T09:07:15.000Z"
+    },
+    {
+      "id": 16,
+      "gameId": 2,
+      "userId": 6,
+      "username": "tuan_fps",
+      "rating": 8,
+      "content": "Nhịp độ cực nhanh, rất hợp giải trí ngắn. Tuy nhiên cày mở hết nâng cấp về sau hơi lặp lại các tầng quen thuộc.",
+      "createdAt": "2026-12-12T10:14:15.000Z"
+    },
+    {
+      "id": 17,
+      "gameId": 2,
+      "userId": 7,
+      "username": "vy_indie",
+      "rating": 10,
+      "content": "Mỗi lần chết không thấy ức chế mà ngược lại còn mở khóa thêm tình tiết mới, thiết kế vũ khí cân bằng đáng nể.",
+      "createdAt": "2026-12-13T11:21:15.000Z"
+    },
+    {
+      "id": 18,
+      "gameId": 2,
+      "userId": 10,
+      "username": "nam_coop",
+      "rating": 6,
+      "content": "Game hay nhưng độ khó tăng vọt khi bật Heat cao, người ít chơi roguelike có thể dễ nản ở giai đoạn đầu.",
+      "createdAt": "2026-12-10T12:28:15.000Z"
+    },
+    {
+      "id": 19,
+      "gameId": 3,
+      "userId": 8,
+      "username": "khanh_souls",
+      "rating": 9,
+      "content": "Cảm giác vung rìu Leviathan rất đầm tay, quay phim one-shot liền mạch. Điểm trừ nhỏ là chủng loại trùm phụ hơi ít.",
+      "createdAt": "2026-12-11T13:35:15.000Z"
+    },
+    {
+      "id": 20,
+      "gameId": 3,
+      "userId": 7,
+      "username": "vy_indie",
+      "rating": 7,
+      "content": "Cốt truyện cha con sâu sắc nhưng các đoạn giải đố và chèo thuyền đôi lúc làm chậm nhịp hành động khá nhiều.",
+      "createdAt": "2026-12-12T14:42:15.000Z"
+    },
+    {
+      "id": 21,
+      "gameId": 4,
+      "userId": 7,
+      "username": "vy_indie",
+      "rating": 10,
+      "content": "Nội dung đồ sộ ngoài sức tưởng tượng cho một game nông trại, chơi trên Switch mang đi đâu cũng tiện.",
+      "createdAt": "2026-12-13T15:49:15.000Z"
+    },
+    {
+      "id": 22,
+      "gameId": 4,
+      "userId": 6,
+      "username": "tuan_fps",
+      "rating": 6,
+      "content": "Đồ họa pixel dễ thương nhưng thanh thể lực đầu game tụt quá nhanh, chưa quen lịch giờ giấc thì hay bị ngất giữa chừng.",
+      "createdAt": "2026-12-10T16:56:15.000Z"
+    },
+    {
+      "id": 23,
+      "gameId": 4,
+      "userId": 3,
+      "username": "gamer_minh",
+      "rating": 8,
+      "content": "Càng chơi càng cuốn vì nhiều bí mật trong hang mỏ và giao lưu dân làng, chỉ tiếc phần câu cá lúc đầu khá khó bấm.",
+      "createdAt": "2026-12-11T17:03:15.000Z"
+    },
+    {
+      "id": 24,
+      "gameId": 4,
+      "userId": 10,
+      "username": "nam_coop",
+      "rating": 9,
+      "content": "Chơi co-op cùng bạn bè chia nhau trồng trọt và đi mỏ vui cực kỳ, giá rẻ mà chơi cả trăm giờ chưa chán.",
+      "createdAt": "2026-12-12T18:10:15.000Z"
+    },
+    {
+      "id": 25,
+      "gameId": 6,
+      "userId": 8,
+      "username": "khanh_souls",
+      "rating": 10,
+      "content": "Thế giới mở không dắt tay đầy mê hoặc, đánh bại Malenia xong cảm giác vỡ òa thực sự.",
+      "createdAt": "2026-12-13T19:17:15.000Z"
+    },
+    {
+      "id": 26,
+      "gameId": 6,
+      "userId": 6,
+      "username": "tuan_fps",
+      "rating": 6,
+      "content": "Game chất lượng nhưng không thân thiện với người mới, ít chỉ dẫn và bản PC thỉnh thoảng vẫn khựng khung hình khi chuyển vùng.",
+      "createdAt": "2026-12-10T08:24:15.000Z"
+    },
+    {
+      "id": 27,
+      "gameId": 6,
+      "userId": 7,
+      "username": "vy_indie",
+      "rating": 9,
+      "content": "Kho vũ khí và phép thuật phong phú cho phép sáng tạo hàng chục lối chơi khác nhau, phần cuối hơi lặp lại một vài boss.",
+      "createdAt": "2026-12-11T09:31:15.000Z"
+    },
+    {
+      "id": 28,
+      "gameId": 7,
+      "userId": 6,
+      "username": "tuan_fps",
+      "rating": 9,
+      "content": "Server 128-tick bắn rất dính đạn, bộ kỹ năng đặc vụ tạo chiều sâu chiến thuật rõ rệt.",
+      "createdAt": "2026-12-12T10:38:15.000Z"
+    },
+    {
+      "id": 29,
+      "gameId": 7,
+      "userId": 10,
+      "username": "nam_coop",
+      "rating": 5,
+      "content": "Chế độ rank gặp khá nhiều tài khoản smurf và đồng đội hay nổi nóng, thiếu tổ đội quen thì leo hạng khá mệt.",
+      "createdAt": "2026-12-13T11:45:15.000Z"
+    },
+    {
+      "id": 30,
+      "gameId": 7,
+      "userId": 9,
+      "username": "dat_racing",
+      "rating": 7,
+      "content": "Tối ưu máy yếu rất tốt nhưng phần mềm chống gian lận Vanguard đòi chạy ngầm từ lúc khởi động Windows hơi bất tiện.",
+      "createdAt": "2026-12-10T12:52:15.000Z"
+    },
+    {
+      "id": 31,
+      "gameId": 7,
+      "userId": 7,
+      "username": "vy_indie",
+      "rating": 8,
+      "content": "Cập nhật đặc vụ và bản đồ đều đặn, skin súng đẹp nhưng giá bán trong cửa hàng hơi đắt.",
+      "createdAt": "2026-12-11T13:59:15.000Z"
+    },
+    {
+      "id": 32,
+      "gameId": 10,
+      "userId": 4,
+      "username": "linh_rpg",
+      "rating": 9,
+      "content": "Sau các bản vá lớn và Phantom Liberty, Night City thực sự lột xác với cốt truyện sâu sắc và dàn nhân vật ấn tượng.",
+      "createdAt": "2026-12-12T14:06:15.000Z"
+    },
+    {
+      "id": 33,
+      "gameId": 10,
+      "userId": 8,
+      "username": "khanh_souls",
+      "rating": 8,
+      "content": "Lối chơi Sandevistan kết hợp katana cực kỳ mãn nhãn, nhạc nền cháy. Đáng tiếc là bật dò tia vẫn ngốn card đồ họa khá nặng.",
+      "createdAt": "2026-12-13T15:13:15.000Z"
+    },
+    {
+      "id": 34,
+      "gameId": 10,
+      "userId": 6,
+      "username": "tuan_fps",
+      "rating": 6,
+      "content": "Bắn súng đã tay nhưng hệ thống cảnh sát và AI giao thông ngoài đường phố thỉnh thoảng vẫn còn khá đơ.",
+      "createdAt": "2026-12-10T16:20:15.000Z"
+    },
+    {
+      "id": 35,
+      "gameId": 10,
+      "userId": 7,
+      "username": "vy_indie",
+      "rating": 8,
+      "content": "Thành phố ban đêm đẹp mê hồn, nhiệm vụ phụ có nhiều lựa chọn ảnh hưởng kết thúc.",
+      "createdAt": "2026-12-11T17:27:15.000Z"
+    },
+    {
+      "id": 36,
+      "gameId": 10,
+      "userId": 9,
+      "username": "dat_racing",
+      "rating": 7,
+      "content": "Ánh sáng đẹp nhưng cảm giác lái xe mô tô và ô tô trong thành phố vẫn hơi trơn, chưa thật sự đã như game đua xe chuyên biệt.",
+      "createdAt": "2026-12-12T18:34:15.000Z"
+    },
+    {
+      "id": 37,
+      "gameId": 13,
+      "userId": 8,
+      "username": "khanh_souls",
+      "rating": 9,
+      "content": "Các trận đấu boss liên hoàn đầy kịch tính, tạo hình yêu quái đậm chất Tây Du Ký và hiệu ứng phép biến hóa rất mượt.",
+      "createdAt": "2026-12-13T19:41:15.000Z"
+    },
+    {
+      "id": 38,
+      "gameId": 13,
+      "userId": 3,
+      "username": "gamer_minh",
+      "rating": 8,
+      "content": "Hình ảnh quá đẹp nhưng thiếu bản đồ nhỏ trong game nên đi qua Chương 3 rất dễ bị lạc đường.",
+      "createdAt": "2026-12-10T08:48:15.000Z"
+    },
+    {
+      "id": 39,
+      "gameId": 13,
+      "userId": 6,
+      "username": "tuan_fps",
+      "rating": 7,
+      "content": "Chuyển động múa thiết bổng mượt mà nhưng thiết kế nhiều bức tường vô hình gây cụt hứng khi muốn khám phá ngóc ngách.",
+      "createdAt": "2026-12-11T09:55:15.000Z"
+    },
+    {
+      "id": 40,
+      "gameId": 13,
+      "userId": 4,
+      "username": "linh_rpg",
+      "rating": 9,
+      "content": "Âm nhạc dân tộc lồng ghép quá hay, mỗi chương đều có phim hoạt họa kết thúc cực kỳ nghệ thuật.",
+      "createdAt": "2026-12-12T10:02:15.000Z"
+    },
+    {
+      "id": 41,
+      "gameId": 13,
+      "userId": 10,
+      "username": "nam_coop",
+      "rating": 6,
+      "content": "Game đòi hỏi máy cấu hình khá cao mới giữ được khung hình ổn định, đánh vài con boss có chiêu thức hơi khó đọc nhịp.",
+      "createdAt": "2026-12-13T11:09:15.000Z"
+    },
+    {
+      "id": 42,
+      "gameId": 14,
+      "userId": 8,
+      "username": "khanh_souls",
+      "rating": 10,
+      "content": "Cơ chế đỡ đòn kiếm chạm kiếm hay nhất từng chơi, thắng được Isshin là một cột mốc đáng nhớ.",
+      "createdAt": "2026-12-10T12:16:15.000Z"
+    },
+    {
+      "id": 43,
+      "gameId": 14,
+      "userId": 3,
+      "username": "gamer_minh",
+      "rating": 9,
+      "content": "Không cho cày cấp hay gọi bạn giúp nên kỹ năng người chơi được thử thách trọn vẹn, rất công bằng.",
+      "createdAt": "2026-12-11T13:23:15.000Z"
+    },
+    {
+      "id": 44,
+      "gameId": 14,
+      "userId": 6,
+      "username": "tuan_fps",
+      "rating": 6,
+      "content": "Khó thực sự khắc nghiệt, góc quay camera ở các góc tường hẹp thỉnh thoảng bị khuất tầm nhìn khi đánh quái lớn.",
+      "createdAt": "2026-12-12T14:30:15.000Z"
+    },
+    {
+      "id": 45,
+      "gameId": 14,
+      "userId": 7,
+      "username": "vy_indie",
+      "rating": 8,
+      "content": "Bối cảnh Nhật Bản chiến quốc u tối đẹp mắt, hệ thống móc dây di chuyển linh hoạt.",
+      "createdAt": "2026-12-13T15:37:15.000Z"
+    },
+    {
+      "id": 46,
+      "gameId": 14,
+      "userId": 10,
+      "username": "nam_coop",
+      "rating": 7,
+      "content": "Chơi xong thấy rất sướng nhưng không có chế độ chơi cùng bạn bè và ít lựa chọn vũ khí chính ngoài thanh kiếm.",
+      "createdAt": "2026-12-10T16:44:15.000Z"
+    },
+    {
+      "id": 47,
+      "gameId": 15,
+      "userId": 4,
+      "username": "linh_rpg",
+      "rating": 10,
+      "content": "Câu chuyện về Arthur Morgan lấy đi nước mắt, thế giới miền Tây sống động đến từng chi tiết nhỏ nhất.",
+      "createdAt": "2026-12-11T17:51:15.000Z"
+    },
+    {
+      "id": 48,
+      "gameId": 15,
+      "userId": 3,
+      "username": "gamer_minh",
+      "rating": 9,
+      "content": "Săn bắn, cưỡi ngựa và tương tác với NPC chân thực khó tin, đáng chơi ít nhất một lần trong đời.",
+      "createdAt": "2026-12-12T18:58:15.000Z"
+    },
+    {
+      "id": 49,
+      "gameId": 15,
+      "userId": 6,
+      "username": "tuan_fps",
+      "rating": 6,
+      "content": "Nhịp độ mở đầu trên núi tuyết quá chậm và thao tác nhặt đồ, lục soát rườm rà khiến người thích hành động nhanh dễ mất kiên nhẫn.",
+      "createdAt": "2026-12-13T19:05:15.000Z"
+    },
+    {
+      "id": 50,
+      "gameId": 15,
+      "userId": 7,
+      "username": "vy_indie",
+      "rating": 9,
+      "content": "Cảnh hoàng hôn và thời tiết động đẹp như tranh vẽ, phần lồng tiếng xuất sắc.",
+      "createdAt": "2026-12-10T08:12:15.000Z"
+    },
+    {
+      "id": 51,
+      "gameId": 15,
+      "userId": 9,
+      "username": "dat_racing",
+      "rating": 7,
+      "content": "Trên PS4/PS5 vẫn bị khóa khung hình 30fps và nhiệm vụ chính hơi gò bó người chơi phải đi đúng kịch bản định sẵn.",
+      "createdAt": "2026-12-11T09:19:15.000Z"
+    },
+    {
+      "id": 52,
+      "gameId": 16,
+      "userId": 7,
+      "username": "vy_indie",
+      "rating": 10,
+      "content": "Tượng đài đặt nền móng cho game phiêu lưu 3D, thiết kế hầm ngục và âm nhạc sáo Ocarina vẫn vượt thời gian.",
+      "createdAt": "2026-12-12T10:26:15.000Z"
+    },
+    {
+      "id": 53,
+      "gameId": 16,
+      "userId": 4,
+      "username": "linh_rpg",
+      "rating": 8,
+      "content": "Cốt truyện du hành thời gian thú vị, chỉ tiếc Water Temple ngày xưa khá rối rắm nếu không đọc hướng dẫn.",
+      "createdAt": "2026-12-13T11:33:15.000Z"
+    },
+    {
+      "id": 54,
+      "gameId": 16,
+      "userId": 6,
+      "username": "tuan_fps",
+      "rating": 6,
+      "content": "Đồ họa N64 góc cạnh và cách điều khiển camera kiểu cũ cần thời gian làm quen nếu bạn mới chơi ở thời điểm hiện tại.",
+      "createdAt": "2026-12-10T12:40:15.000Z"
+    },
+    {
+      "id": 55,
+      "gameId": 16,
+      "userId": 8,
+      "username": "khanh_souls",
+      "rating": 9,
+      "content": "Cơ chế khóa mục tiêu Z-Targeting là phát minh thiên tài mà tới nay hàng loạt game hành động vẫn học hỏi.",
+      "createdAt": "2026-12-11T13:47:15.000Z"
+    },
+    {
+      "id": 56,
+      "gameId": 17,
+      "userId": 10,
+      "username": "nam_coop",
+      "rating": 9,
+      "content": "Cảm giác hàng trăm con zombie ùa tới leo chồng lên nhau cực kỳ đã mắt, rủ đủ 4 người bạn bắn giải trí cuối tuần rất vui.",
+      "createdAt": "2026-12-12T14:54:15.000Z"
+    },
+    {
+      "id": 57,
+      "gameId": 17,
+      "userId": 6,
+      "username": "tuan_fps",
+      "rating": 8,
+      "content": "Nhiều lớp nhân vật và vũ khí nâng cấp đa dạng, máy tầm trung vẫn kéo mượt ở cảnh bầy đàn đông.",
+      "createdAt": "2026-12-13T15:01:15.000Z"
+    },
+    {
+      "id": 58,
+      "gameId": 17,
+      "userId": 3,
+      "username": "gamer_minh",
+      "rating": 6,
+      "content": "Cốt truyện từng chương khá rời rạc, nếu chơi một mình với AI đồng đội ở độ khó cao thì bot hỗ trợ hơi kém.",
+      "createdAt": "2026-12-10T16:08:15.000Z"
+    },
+    {
+      "id": 59,
+      "gameId": 17,
+      "userId": 7,
+      "username": "vy_indie",
+      "rating": 7,
+      "content": "Chế độ Horde Mode thủ thành cuốn hút nhưng cày cấp súng hơi lâu và một số DLC tính phí riêng.",
+      "createdAt": "2026-12-11T17:15:15.000Z"
+    },
+    {
+      "id": 60,
+      "gameId": 18,
+      "userId": 9,
+      "username": "dat_racing",
+      "rating": 9,
+      "content": "Trailer cho thấy Vice City sống động vượt bậc, hiệu ứng ánh sáng, đám đông và xe cộ hứa hẹn bước nhảy vọt lớn.",
+      "createdAt": "2026-12-12T18:22:15.000Z"
+    },
+    {
+      "id": 61,
+      "gameId": 18,
+      "userId": 3,
+      "username": "gamer_minh",
+      "rating": 8,
+      "content": "Rất kỳ vọng vào cốt truyện hai nhân vật chính và bản đồ rộng lớn, mong Rockstar chăm chút tốt phần chơi đơn.",
+      "createdAt": "2026-12-13T19:29:15.000Z"
+    },
+    {
+      "id": 62,
+      "gameId": 18,
+      "userId": 6,
+      "username": "tuan_fps",
+      "rating": 6,
+      "content": "Chờ đợi quá lâu và lo ngại game chỉ phát hành trước trên PlayStation mà người chơi PC phải đợi thêm nhiều tháng.",
+      "createdAt": "2026-12-10T08:36:15.000Z"
+    },
+    {
+      "id": 63,
+      "gameId": 18,
+      "userId": 10,
+      "username": "nam_coop",
+      "rating": 7,
+      "content": "Hy vọng phần Online mới sẽ bớt tình trạng cày cuốc nặng nề và hack như phần 5 trước kia.",
+      "createdAt": "2026-12-11T09:43:15.000Z"
+    },
+    {
+      "id": 64,
+      "gameId": 19,
+      "userId": 8,
+      "username": "khanh_souls",
+      "rating": 9,
+      "content": "Nhịp đỡ gạt và phản đòn võ hiệp trong bản chơi thử mượt như phim kiếm hiệp, tốc độ giao tranh cực kỳ cuốn.",
+      "createdAt": "2026-12-12T10:50:15.000Z"
+    },
+    {
+      "id": 65,
+      "gameId": 19,
+      "userId": 4,
+      "username": "linh_rpg",
+      "rating": 8,
+      "content": "Phong cách mỹ thuật u tối kết hợp kung-fu rất lạ mắt, tạo hình vũ khí ấn tượng.",
+      "createdAt": "2026-12-13T11:57:15.000Z"
+    },
+    {
+      "id": 66,
+      "gameId": 19,
+      "userId": 6,
+      "username": "tuan_fps",
+      "rating": 6,
+      "content": "Mới chỉ được trải nghiệm qua video và bản demo ngắn nên vẫn cần chờ xem bản chính thức có giữ được độ dài nội dung tốt không.",
+      "createdAt": "2026-12-10T12:04:15.000Z"
+    },
+    {
+      "id": 67,
+      "gameId": 19,
+      "userId": 3,
+      "username": "gamer_minh",
+      "rating": 8,
+      "content": "Hiệu ứng đòn đánh sắc nét và không quá khắt khe như Soulslike truyền thống, rất đáng trông chờ.",
+      "createdAt": "2026-12-11T13:11:15.000Z"
+    },
+    {
+      "id": 68,
+      "gameId": 20,
+      "userId": 7,
+      "username": "vy_indie",
+      "rating": 9,
+      "content": "Không khí kinh dị sinh tồn u ám đặc trưng của dòng Resident Evil quay trở lại mạnh mẽ, âm thanh tạo áp lực rất tốt.",
+      "createdAt": "2026-12-12T14:18:15.000Z"
+    },
+    {
+      "id": 69,
+      "gameId": 20,
+      "userId": 8,
+      "username": "khanh_souls",
+      "rating": 8,
+      "content": "Quản lý đạn dược và giải đố căng não đúng chất kinh điển.",
+      "createdAt": "2026-12-13T15:25:15.000Z"
+    },
+    {
+      "id": 70,
+      "gameId": 20,
+      "userId": 6,
+      "username": "tuan_fps",
+      "rating": 6,
+      "content": "Nhịp di chuyển của nhân vật hơi nặng nề khi né quái vật ở hành lang hẹp, cấu hình đề nghị khá cao.",
+      "createdAt": "2026-12-10T16:32:15.000Z"
+    },
+    {
+      "id": 71,
+      "gameId": 20,
+      "userId": 10,
+      "username": "nam_coop",
+      "rating": 7,
+      "content": "Cốt truyện hấp dẫn nhưng giá bán khi mới mở đặt trước hơi cao đối với sinh viên.",
+      "createdAt": "2026-12-11T17:39:15.000Z"
+    },
+    {
+      "id": 72,
+      "gameId": 21,
+      "userId": 3,
+      "username": "gamer_minh",
+      "rating": 8,
+      "content": "Do đội ngũ làm Hitman phát triển nên phần lén lút, ngụy trang và dùng thiết bị điệp viên rất đáng tin cậy.",
+      "createdAt": "2026-12-12T18:46:15.000Z"
+    },
+    {
+      "id": 73,
+      "gameId": 21,
+      "userId": 6,
+      "username": "tuan_fps",
+      "rating": 8,
+      "content": "Kết hợp hài hòa giữa hành động điện ảnh và ám sát nhiều hướng tiếp cận.",
+      "createdAt": "2026-12-13T19:53:15.000Z"
+    },
+    {
+      "id": 74,
+      "gameId": 21,
+      "userId": 9,
+      "username": "dat_racing",
+      "rating": 6,
+      "content": "Các trường đoạn rượt đuổi xe và đấu súng cần cải thiện cảm giác va chạm cho chân thực hơn.",
+      "createdAt": "2026-12-10T08:00:15.000Z"
+    },
+    {
+      "id": 75,
+      "gameId": 21,
+      "userId": 7,
+      "username": "vy_indie",
+      "rating": 7,
+      "content": "Góc nhìn trẻ trung về James Bond khá mới mẻ nhưng cần tránh bị lặp lại nhiệm vụ giống kiểu Hitman.",
+      "createdAt": "2026-12-11T09:07:15.000Z"
+    },
+    {
+      "id": 76,
+      "gameId": 22,
+      "userId": 6,
+      "username": "tuan_fps",
+      "rating": 8,
+      "content": "Tối ưu tốt trên điện thoại tầm trung, giao tranh 5v5 nhanh gọn chỉ tầm 15 phút mỗi trận.",
+      "createdAt": "2026-12-12T10:14:15.000Z"
+    },
+    {
+      "id": 77,
+      "gameId": 22,
+      "userId": 3,
+      "username": "gamer_minh",
+      "rating": 9,
+      "content": "Nhiều tướng miễn phí cho người mới, hiệu ứng chiêu thức bắt mắt và hệ thống ping giao tiếp rõ ràng.",
+      "createdAt": "2026-12-13T11:21:15.000Z"
+    },
+    {
+      "id": 78,
+      "gameId": 22,
+      "userId": 10,
+      "username": "nam_coop",
+      "rating": 5,
+      "content": "Ghép trận ở rank thấp thỉnh thoảng chênh lệch trình độ rõ rệt và gặp người chơi AFK giữa trận khá ức chế.",
+      "createdAt": "2026-12-10T12:28:15.000Z"
+    },
+    {
+      "id": 79,
+      "gameId": 22,
+      "userId": 7,
+      "username": "vy_indie",
+      "rating": 7,
+      "content": "Dễ tiếp cận cho người từng chơi MOBA nhưng dung lượng gói tài nguyên tải về máy khá nặng.",
+      "createdAt": "2026-12-11T13:35:15.000Z"
+    },
+    {
+      "id": 80,
+      "gameId": 23,
+      "userId": 4,
+      "username": "linh_rpg",
+      "rating": 10,
+      "content": "Sự kết hợp giữa đánh theo lượt và né đòn theo thời gian thực tạo cảm giác kịch tính chưa từng thấy, nhạc nền tuyệt phẩm.",
+      "createdAt": "2026-12-12T14:42:15.000Z"
+    },
+    {
+      "id": 81,
+      "gameId": 23,
+      "userId": 7,
+      "username": "vy_indie",
+      "rating": 9,
+      "content": "Phong cách hội họa Pháp đẹp mê hồn, cốt truyện bi tráng cuốn hút ngay từ 30 phút đầu tiên.",
+      "createdAt": "2026-12-13T15:49:15.000Z"
+    },
+    {
+      "id": 82,
+      "gameId": 23,
+      "userId": 8,
+      "username": "khanh_souls",
+      "rating": 8,
+      "content": "Canh chuẩn khung hình parry rất đã nhưng ai không quen phản xạ nhanh sẽ thấy độ khó hơi gắt ở một số boss ẩn.",
+      "createdAt": "2026-12-10T16:56:15.000Z"
+    },
+    {
+      "id": 83,
+      "gameId": 23,
+      "userId": 6,
+      "username": "tuan_fps",
+      "rating": 6,
+      "content": "Phân cảnh chuyển vùng đôi lúc hơi tối và thiếu bản đồ mini nên dễ đi sót rương ẩn.",
+      "createdAt": "2026-12-11T17:03:15.000Z"
+    },
+    {
+      "id": 84,
+      "gameId": 24,
+      "userId": 6,
+      "username": "tuan_fps",
+      "rating": 9,
+      "content": "Cảm giác ngắm bắn và âm thanh súng ống vẫn đứng đầu dòng game FPS hiện đại, phần chơi mạng nhịp độ cao cực cuốn.",
+      "createdAt": "2026-12-12T18:10:15.000Z"
+    },
+    {
+      "id": 85,
+      "gameId": 24,
+      "userId": 10,
+      "username": "nam_coop",
+      "rating": 8,
+      "content": "Bắn đấu đội và chế độ nhiệm vụ phối hợp giải trí rất tốt cùng nhóm bạn.",
+      "createdAt": "2026-12-13T19:17:15.000Z"
+    },
+    {
+      "id": 86,
+      "gameId": 24,
+      "userId": 3,
+      "username": "gamer_minh",
+      "rating": 5,
+      "content": "Dung lượng cài đặt quá lớn chiếm hàng trăm GB ổ cứng và chiến dịch chơi đơn có phần hơi ngắn.",
+      "createdAt": "2026-12-10T08:24:15.000Z"
+    },
+    {
+      "id": 87,
+      "gameId": 24,
+      "userId": 9,
+      "username": "dat_racing",
+      "rating": 7,
+      "content": "Ghép trận dựa theo kỹ năng (SBMM) quá gắt khiến những trận bắn giải trí buổi tối cũng căng như đánh giải.",
+      "createdAt": "2026-12-11T09:31:15.000Z"
+    },
+    {
+      "id": 88,
+      "gameId": 25,
+      "userId": 9,
+      "username": "dat_racing",
+      "rating": 8,
+      "content": "Chuyển động cầu thủ mượt hơn, bản quyền giải đấu và áo đấu đầy đủ giúp trải nghiệm bóng đá sống động.",
+      "createdAt": "2026-12-12T10:38:15.000Z"
+    },
+    {
+      "id": 89,
+      "gameId": 25,
+      "userId": 10,
+      "username": "nam_coop",
+      "rating": 9,
+      "content": "Đá giao hữu 2v2 hoặc Career Mode cùng bạn bè cuối tuần vẫn là lựa chọn không thể thay thế.",
+      "createdAt": "2026-12-13T11:45:15.000Z"
+    },
+    {
+      "id": 90,
+      "gameId": 25,
+      "userId": 6,
+      "username": "tuan_fps",
+      "rating": 5,
+      "content": "Thay đổi lối chơi giữa các năm không quá đột phá, chế độ Ultimate Team vẫn thiên hướng mở thẻ khá tốn kém.",
+      "createdAt": "2026-12-10T12:52:15.000Z"
+    },
+    {
+      "id": 91,
+      "gameId": 25,
+      "userId": 3,
+      "username": "gamer_minh",
+      "rating": 7,
+      "content": "Trọng tài đôi lúc bắt lỗi va chạm nhẹ hơi gắt và server đá online giờ cao điểm thi thoảng có độ trễ nhẹ.",
+      "createdAt": "2026-12-11T13:59:15.000Z"
+    },
+    {
+      "id": 92,
+      "gameId": 26,
+      "userId": 9,
+      "username": "dat_racing",
+      "rating": 10,
+      "content": "Bản đồ rộng lớn với hàng trăm mẫu xe chi tiết từ siêu xe đến xe đường phố, vừa lái xe vừa ngắm cảnh quá thư giãn.",
+      "createdAt": "2026-12-12T14:06:15.000Z"
+    },
+    {
+      "id": 93,
+      "gameId": 26,
+      "userId": 3,
+      "username": "gamer_minh",
+      "rating": 8,
+      "content": "Hỗ trợ cả tay cầm lẫn bàn phím rất dễ điều khiển, sự kiện đua theo mùa phong phú.",
+      "createdAt": "2026-12-13T15:13:15.000Z"
+    },
+    {
+      "id": 94,
+      "gameId": 26,
+      "userId": 6,
+      "username": "tuan_fps",
+      "rating": 6,
+      "content": "Dung lượng game rất lớn và phần thưởng quay số xe đầu game hơi nhiều khiến cảm giác chinh phục bị rút ngắn.",
+      "createdAt": "2026-12-10T16:20:15.000Z"
+    },
+    {
+      "id": 95,
+      "gameId": 26,
+      "userId": 7,
+      "username": "vy_indie",
+      "rating": 8,
+      "content": "Âm thanh động cơ chân thực và thời tiết thay đổi đẹp mắt.",
+      "createdAt": "2026-12-11T17:27:15.000Z"
+    },
+    {
+      "id": 96,
+      "gameId": 27,
+      "userId": 3,
+      "username": "gamer_minh",
+      "rating": 9,
+      "content": "Bắn tơ lướt cánh bay khắp New York cực nhanh gần như không có thời gian tải màn, đánh đấm đã tay.",
+      "createdAt": "2026-12-12T18:34:15.000Z"
+    },
+    {
+      "id": 97,
+      "gameId": 27,
+      "userId": 4,
+      "username": "linh_rpg",
+      "rating": 8,
+      "content": "Cốt truyện hai Người Nhện Peter và Miles kết hợp hấp dẫn, các màn đấu trùm Venom hoành tráng.",
+      "createdAt": "2026-12-13T19:41:15.000Z"
+    },
+    {
+      "id": 98,
+      "gameId": 27,
+      "userId": 7,
+      "username": "vy_indie",
+      "rating": 6,
+      "content": "Các hoạt động phụ dọn căn cứ trên bản đồ còn hơi lặp lại, mạch truyện phần ba trôi qua hơi nhanh.",
+      "createdAt": "2026-12-10T08:48:15.000Z"
+    },
+    {
+      "id": 99,
+      "gameId": 27,
+      "userId": 8,
+      "username": "khanh_souls",
+      "rating": 7,
+      "content": "Độ khó chiến đấu ở mức vừa phải, giá game hệ PlayStation hơi cao nếu chơi hết cốt truyện trong khoảng 20 giờ.",
+      "createdAt": "2026-12-11T09:55:15.000Z"
+    },
+    {
+      "id": 100,
+      "gameId": 28,
+      "userId": 7,
+      "username": "vy_indie",
+      "rating": 8,
+      "content": "Khai thác khía cạnh tâm lý ngột ngạt rất tốt, phong cách kể chuyện bí ẩn gợi nhớ những phần Silent Hill đời đầu.",
+      "createdAt": "2026-12-12T10:02:15.000Z"
+    },
+    {
+      "id": 101,
+      "gameId": 28,
+      "userId": 4,
+      "username": "linh_rpg",
+      "rating": 8,
+      "content": "Thiết kế âm thanh rợn gáy khi đeo tai nghe, cốt truyện nhiều tầng ý nghĩa.",
+      "createdAt": "2026-12-13T11:09:15.000Z"
+    },
+    {
+      "id": 102,
+      "gameId": 28,
+      "userId": 6,
+      "username": "tuan_fps",
+      "rating": 6,
+      "content": "Nhịp game chậm và thiên nhiều về đi bộ giải đố nên người thích bắn quái dồn dập có thể thấy hơi buồn ngủ.",
+      "createdAt": "2026-12-10T12:16:15.000Z"
+    },
+    {
+      "id": 103,
+      "gameId": 28,
+      "userId": 10,
+      "username": "nam_coop",
+      "rating": 7,
+      "content": "Không khí sương mù ấn tượng nhưng thời lượng chơi chính hơi ngắn.",
+      "createdAt": "2026-12-11T13:23:15.000Z"
+    },
+    {
+      "id": 104,
+      "gameId": 29,
+      "userId": 4,
+      "username": "linh_rpg",
+      "rating": 8,
+      "content": "Bối cảnh Nhật Bản thời phong kiến đẹp rực rỡ theo bốn mùa, hệ thống ẩn nấp trong bóng tối của Naoe làm rất tốt.",
+      "createdAt": "2026-12-12T14:30:15.000Z"
+    },
+    {
+      "id": 105,
+      "gameId": 29,
+      "userId": 8,
+      "username": "khanh_souls",
+      "rating": 8,
+      "content": "Hai nhân vật Naoe và Yasuke mang lại hai phong cách hoàn toàn khác biệt giữa ám sát lén lút và cận chiến trực diện.",
+      "createdAt": "2026-12-13T15:37:15.000Z"
+    },
+    {
+      "id": 106,
+      "gameId": 29,
+      "userId": 6,
+      "username": "tuan_fps",
+      "rating": 5,
+      "content": "Bản đồ rộng nhưng vẫn vướng công thức lặp lại nhiệm vụ chiếm cứ điểm quen thuộc và cửa hàng vật phẩm trong game.",
+      "createdAt": "2026-12-10T16:44:15.000Z"
+    },
+    {
+      "id": 107,
+      "gameId": 29,
+      "userId": 7,
+      "username": "vy_indie",
+      "rating": 7,
+      "content": "Ánh sáng và kiến trúc thành cổ rất chi tiết, nhưng biểu cảm hội thoại một số nhiệm vụ phụ còn hơi cứng.",
+      "createdAt": "2026-12-11T17:51:15.000Z"
+    },
+    {
+      "id": 108,
+      "gameId": 1,
+      "userId": 1,
+      "username": "admin",
+      "rating": 5,
+      "content": "chán",
+      "createdAt": "2026-12-14T09:21:57.785Z"
+    },
+    {
+      "id": 109,
+      "gameId": 19,
+      "userId": 1,
+      "username": "admin",
+      "rating": 10,
+      "content": "cuốn",
+      "createdAt": "2026-12-14T09:22:10.299Z"
+    },
+    {
+      "id": 110,
+      "gameId": 6,
+      "userId": 1,
+      "username": "admin",
+      "rating": 3,
+      "content": "nhàn",
+      "createdAt": "2026-12-14T09:22:40.843Z"
+    }
+  ],
+  "posts": [
+    {
+      "id": 1,
+      "userId": 4,
+      "username": "linh_rpg",
+      "title": "Mẹo làm quen nhanh cho người mới chơi The Witcher 3",
+      "content": "Khi mới bắt đầu ở White Orchard, hãy ghé các bảng thông báo để mở thêm điểm hỏi chấm. Ưu tiên thu thập đủ công thức thuốc Swallow để hồi máu và dùng dấu Quen trước khi lao vào quái vật mạnh.",
+      "createdAt": "2026-12-05T08:20:27.220Z"
+    },
+    {
+      "id": 2,
+      "userId": 3,
+      "username": "gamer_minh",
+      "title": "Top 3 vũ khí dễ leo màn đầu tiên trong Hades",
+      "content": "Với người mới, Khiên (Shield of Chaos) rất an toàn vì vừa đỡ đòn vừa húc được. Ngoài ra Cung (Heart-Seeking Bow) kết hợp bùa Zeus hoặc Artemis giúp giữ khoảng cách cực tốt khi đánh boss.",
+      "createdAt": "2026-12-06T08:20:27.220Z"
+    },
+    {
+      "id": 3,
+      "userId": 4,
+      "username": "linh_rpg",
+      "title": "Cách kiếm tiền ổn định trong mùa đầu tiên Stardew Valley",
+      "content": "Mùa Xuân nên tập trung trồng Khoai tây và Dâu tây ở lễ hội Trứng. Đừng quên nâng cấp bình tưới nước trước ngày mưa để tiết kiệm 1 ngày không cần tưới cây.",
+      "createdAt": "2026-12-07T08:20:27.220Z"
+    },
+    {
+      "id": 4,
+      "userId": 3,
+      "username": "gamer_minh",
+      "title": "Kinh nghiệm tối ưu FPS khi chơi Valorant trên laptop tầm trung",
+      "content": "Tắt V-Sync, đặt các thiết lập đồ họa phụ ở mức Low nhưng giữ Multithreaded Rendering ở chế độ On. Khóa FPS ở mức màn hình hỗ trợ để máy mát và ổn định khung hình khi giao tranh.",
+      "createdAt": "2026-12-08T08:20:27.220Z"
+    },
+    {
+      "id": 5,
+      "userId": 1,
+      "username": "admin",
+      "title": "Nội quy cộng đồng GameHub – Chia sẻ văn minh, đánh giá khách quan",
+      "content": "Chào mừng các thành viên mới đến với GameHub! Hãy tôn trọng ý kiến của người khác, không dùng từ ngữ công kích khi tranh luận về game và hạn chế tiết lộ cốt truyện (spoiler) nếu chưa cảnh báo trước.",
+      "createdAt": "2026-12-04T08:20:27.220Z"
+    },
+    {
+      "id": 6,
+      "userId": 8,
+      "username": "khanh_souls",
+      "title": "Mẹo làm quen nhịp Parry trong Sekiro và dòng game hành động cận chiến",
+      "content": "Thay vì cố né lộn ra xa như các game nhập vai khác, hãy tập quan sát động tác vung kiếm của đối thủ và gõ nút đỡ theo nhịp gõ. Khi nghe tiếng va chạm kim loại chói tai kèm tia lửa lớn là lúc đối thủ sắp lộ sơ hở để phản công nhanh.",
+      "createdAt": "2026-12-10T11:20:00.000Z"
+    },
+    {
+      "id": 7,
+      "userId": 4,
+      "username": "linh_rpg",
+      "title": "Cảm nhận nhanh về Clair Obscur: Expedition 33 – Luồng gió mới cho RPG theo lượt",
+      "content": "Điểm làm mình ấn tượng nhất là hệ thống chiến đấu kết hợp giữa tính toán lượt đi cổ điển và né/phản đòn theo thời gian thực. Ngay cả khi đến lượt quái vật tấn công, người chơi vẫn phải tập trung cao độ chứ không chỉ ngồi nhìn màn hình.",
+      "createdAt": "2026-12-11T09:15:00.000Z"
+    },
+    {
+      "id": 8,
+      "userId": 10,
+      "username": "nam_coop",
+      "title": "Gợi ý đội hình 4 người cân mọi màn khó trong World War Z cuối tuần",
+      "content": "Để trụ vững trước biển zombie ở độ khó cao, đội hình dễ phối hợp nhất gồm 1 Medic giữ máu và tạo màn khói cứu đồng đội, 1 Fixer tiếp đạn nổ, 1 Hellraiser dọn bầy đàn bằng C4 và 1 Slasher chặn cửa khi quái áp sát.",
+      "createdAt": "2026-12-12T08:30:00.000Z"
+    },
+    {
+      "id": 9,
+      "userId": 9,
+      "username": "dat_racing",
+      "title": "Chia sẻ thiết lập tay cầm mượt mà cho Forza Horizon 6 và EA SPORTS FC 27",
+      "content": "Nếu chơi game đua xe bằng tay cầm, bạn nên hạ nhẹ vùng chết (deadzone) cần gạt trái xuống khoảng 3–5% để vào cua nhạy hơn. Còn với EA SPORTS FC 27, tắt hỗ trợ chuyền bóng tự động hoàn toàn ở mức Semi giúp kiểm soát hướng chọc khe chính xác hơn hẳn.",
+      "createdAt": "2026-12-13T14:10:00.000Z"
+    },
+    {
+      "id": 10,
+      "userId": 7,
+      "username": "vy_indie",
+      "title": "Kinh nghiệm chọn game phù hợp cấu hình laptop văn phòng năm 2026",
+      "content": "Không nhất thiết phải có card đồ họa rời đắt tiền mới chơi game hay. Những tựa game như Hades, Stardew Valley, The Legend of Zelda hay Valorant đều chạy rất nhẹ trên máy dùng đồ họa tích hợp mà vẫn mang lại hàng trăm giờ giải trí chất lượng.",
+      "createdAt": "2026-12-14T07:50:00.000Z"
+    }
+  ],
+  "comments": [
+    {
+      "id": 1,
+      "postId": 1,
+      "userId": 3,
+      "username": "gamer_minh",
+      "content": "Mình cũng hay dùng Quen, cứu mạng rất nhiều lần ở độ khó Death March!",
+      "createdAt": "2026-12-07T16:20:27.220Z"
+    },
+    {
+      "id": 2,
+      "postId": 1,
+      "userId": 1,
+      "username": "admin",
+      "content": "Bài hướng dẫn rất hữu ích cho người mới bắt đầu.",
+      "createdAt": "2026-12-08T00:20:27.220Z"
+    },
+    {
+      "id": 3,
+      "postId": 2,
+      "userId": 4,
+      "username": "linh_rpg",
+      "content": "Mình thích dùng Găng tay kết hợp bùa Athena để phản đòn nữa.",
+      "createdAt": "2026-12-08T04:20:27.220Z"
+    },
+    {
+      "id": 4,
+      "postId": 3,
+      "userId": 3,
+      "username": "gamer_minh",
+      "content": "Mẹo nâng cấp bình tưới trước ngày mưa chuẩn quá, trước giờ toàn quên.",
+      "createdAt": "2026-12-08T12:20:27.220Z"
+    },
+    {
+      "id": 5,
+      "postId": 4,
+      "userId": 4,
+      "username": "linh_rpg",
+      "content": "Cảm ơn bạn, mình tắt V-Sync xong thấy bắn mượt hẳn.",
+      "createdAt": "2026-12-08T22:20:27.220Z"
+    },
+    {
+      "id": 6,
+      "postId": 5,
+      "userId": 3,
+      "username": "gamer_minh",
+      "content": "Đã đọc nội quy, chúc cộng đồng ngày càng phát triển!",
+      "createdAt": "2026-12-07T06:20:27.220Z"
+    },
+    {
+      "id": 7,
+      "postId": 6,
+      "userId": 4,
+      "username": "linh_rpg",
+      "content": "Chuẩn luôn, hồi đầu mình cứ né lộn suốt nên đánh mãi không qua Genichiro.",
+      "createdAt": "2026-12-10T13:05:00.000Z"
+    },
+    {
+      "id": 8,
+      "postId": 6,
+      "userId": 6,
+      "username": "tuan_fps",
+      "content": "Nghe tiếng kiếm chạm nhau đánh rất sướng tai, qua được ải đầu là ghiền ngay.",
+      "createdAt": "2026-12-10T15:40:00.000Z"
+    },
+    {
+      "id": 9,
+      "postId": 7,
+      "userId": 7,
+      "username": "vy_indie",
+      "content": "Phần nhạc nền và mỹ thuật kiểu Pháp cũng cực kỳ xuất sắc nữa bạn.",
+      "createdAt": "2026-12-11T12:00:00.000Z"
+    },
+    {
+      "id": 10,
+      "postId": 8,
+      "userId": 3,
+      "username": "gamer_minh",
+      "content": "Thiếu Fixer tiếp đạn là tới màn thủ cổng hay bị hết sạch đạn giữa chừng lắm.",
+      "createdAt": "2026-12-12T10:15:00.000Z"
+    },
+    {
+      "id": 11,
+      "postId": 9,
+      "userId": 10,
+      "username": "nam_coop",
+      "content": "Để tối về chỉnh thử deadzone cho tay cầm xem có bớt trượt cua không.",
+      "createdAt": "2026-12-13T16:45:00.000Z"
+    },
+    {
+      "id": 12,
+      "postId": 10,
+      "userId": 1,
+      "username": "admin",
+      "content": "Gợi ý rất thiết thực cho các bạn sinh viên dùng laptop mỏng nhẹ.",
+      "createdAt": "2026-12-14T08:25:00.000Z"
+    }
+  ]
+}

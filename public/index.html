@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>GameHub - Cộng đồng game</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<nav id="nav"></nav>
+<main>
+  <section id="spotlightHero" class="spotlight" aria-labelledby="spotlightTitle">
+    <div class="spotlight-content">
+      <div class="spotlight-eyebrow">
+        <span id="spotlightBadge" class="rating-badge">★ 9.0 / 10</span>
+        <span class="spotlight-kicker">Tựa game nổi bật</span>
+      </div>
+      <h1 id="spotlightTitle">Cộng đồng Game thủ &amp; Đánh giá</h1>
+      <div id="spotlightMeta" class="spotlight-meta mono-meta">Thư viện đánh giá minh bạch · Thang điểm 1–10</div>
+      <p id="spotlightDesc" class="spotlight-desc">Khám phá trò chơi theo thể loại và nền tảng, chấm điểm minh bạch theo thang 1–10 và chia sẻ kinh nghiệm cùng cộng đồng GameHub.</p>
+      <div class="spotlight-actions">
+        <a id="spotlightLink" href="#games-section" class="btn-link primary">Xem đánh giá</a>
+        <a href="/posts.html" class="btn-link">Bài viết cộng đồng</a>
+      </div>
+      <div class="spotlight-kpis" id="statPills">
+        <span class="kpi-item"><strong id="statGames">0</strong> Tựa game</span>
+        <span class="kpi-item"><strong id="statMembers">0</strong> Thành viên</span>
+        <span class="kpi-item"><strong id="statReviews">0</strong> Đánh giá</span>
+        <a href="/posts.html" class="kpi-item"><strong id="statPosts">0</strong> Bài viết</a>
+      </div>
+    </div>
+    <div class="spotlight-media">
+      <img id="spotlightImg" src="/images/games/game-1.webp" alt="Ảnh minh họa tựa game nổi bật tại GameHub" loading="eager">
+    </div>
+  </section>
+
+  <section id="games-section" aria-labelledby="gamesHeading">
+    <div class="section-header">
+      <h2 id="gamesHeading" class="section-title">Danh sách trò chơi</h2>
+      <span class="muted">Thang điểm cộng đồng 1–10 · Nhấn <code>/</code> để tìm nhanh</span>
+    </div>
+
+    <div class="filter-bar">
+      <div class="search-box">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input id="q" aria-label="Tìm tên game" placeholder="Tìm kiếm trò chơi...">
+        <button type="button" id="clearSearch" class="clear-search" aria-label="Xóa từ khóa tìm kiếm" style="display:none">×</button>
+      </div>
+      <select id="genre" aria-label="Lọc theo thể loại"><option value="">Mọi thể loại</option></select>
+      <select id="platform" aria-label="Lọc theo nền tảng"><option value="">Mọi nền tảng</option></select>
+      <select id="sort" aria-label="Sắp xếp trò chơi">
+        <option value="default">Sắp xếp: Mặc định</option>
+        <option value="rating">Điểm cao nhất</option>
+        <option value="reviews">Nhiều đánh giá</option>
+        <option value="name">Tên A–Z</option>
+      </select>
+      <button id="resetFilter" type="button" class="secondary" style="display:none">Đặt lại</button>
+    </div>
+
+    <div id="filterAlert" class="error" role="alert" style="display:none"></div>
+    <div id="resultSummary" class="muted result-summary" aria-live="polite"></div>
+
+    <div id="list" class="grid" aria-busy="true">
+      <div class="skeleton-card" aria-hidden="true"></div>
+      <div class="skeleton-card" aria-hidden="true"></div>
+      <div class="skeleton-card" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="community-strip" aria-labelledby="postsHeading">
+    <div class="section-header">
+      <h2 id="postsHeading" class="section-title">Bài viết cộng đồng mới nhất</h2>
+      <a href="/posts.html">Xem tất cả bài viết →</a>
+    </div>
+    <div id="latestPosts" class="post-mini-grid">
+      <p class="muted">Đang tải bài viết nổi bật...</p>
+    </div>
+  </section>
+</main>
+<script src="/js/common.js"></script>
+<script src="/js/games.js"></script>
+</body>
+</html>

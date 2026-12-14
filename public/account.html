@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Tài khoản - GameHub</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<nav id="nav"></nav>
+<main class="main--narrow">
+  <header class="page-head">
+    <div>
+      <h1>Quản lý tài khoản</h1>
+      <p class="page-head-sub">Xem thông tin hồ sơ thành viên và cập nhật mật khẩu bảo mật.</p>
+    </div>
+  </header>
+
+  <section class="card profile-card" id="profile" aria-label="Thông tin hồ sơ">
+    <p class="muted">Đang tải thông tin tài khoản...</p>
+  </section>
+
+  <section class="card password-card" aria-labelledby="pwHeading">
+    <h2 id="pwHeading">Đổi mật khẩu</h2>
+    <form id="pwForm" novalidate>
+      <div class="field-group">
+        <label for="oldPassword">Mật khẩu hiện tại</label>
+        <input id="oldPassword" class="full-width" type="password" autocomplete="current-password" aria-label="Mật khẩu hiện tại" placeholder="Nhập mật khẩu hiện tại" required>
+      </div>
+
+      <div class="field-group">
+        <label for="newPassword">Mật khẩu mới</label>
+        <input id="newPassword" class="full-width" type="password" autocomplete="new-password" aria-label="Mật khẩu mới tối thiểu 6 ký tự" placeholder="Tối thiểu 6 ký tự" required>
+      </div>
+
+      <div class="field-group">
+        <label for="confirmPassword">Xác nhận mật khẩu mới</label>
+        <input id="confirmPassword" class="full-width" type="password" autocomplete="new-password" aria-label="Xác nhận lại mật khẩu mới" placeholder="Nhập lại mật khẩu mới" required>
+      </div>
+
+      <p class="error" id="err" role="alert"></p>
+      <p class="success" id="ok" role="status"></p>
+      <button id="savePw" type="submit">Cập nhật mật khẩu</button>
+    </form>
+  </section>
+</main>
+<script src="/js/common.js"></script>
+<script src="/js/account.js"></script>
+</body>
+</html>

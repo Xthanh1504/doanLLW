@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Chi tiết game - GameHub</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<nav id="nav"></nav>
+<main>
+  <section class="detail-backdrop" aria-label="Ảnh nền trò chơi">
+    <img id="backdropImg" class="detail-backdrop-img" src="/images/cover-default.svg" alt="" aria-hidden="true">
+    <a href="/" id="backToGames" class="detail-back-link">← Quay lại danh sách trò chơi</a>
+  </section>
+
+  <div class="detail-layout">
+    <aside id="detail" class="detail-sidebar" aria-label="Thông tin trò chơi">
+      <div class="card detail-poster-card">
+        <div class="detail-sidebar-body">
+          <p class="muted">Đang tải thông tin game...</p>
+        </div>
+      </div>
+    </aside>
+
+    <section class="detail-main" aria-labelledby="reviewHeading">
+      <form id="reviewForm" class="card review-form-card" novalidate>
+        <h2 id="reviewHeading">Đánh giá của cộng đồng</h2>
+        <p class="muted" id="authHint"></p>
+
+        <div class="review-field">
+          <label for="rating">Điểm đánh giá (1–10)</label>
+          <div class="rating-input-row">
+            <div id="ratingChips" class="rating-chips" role="group" aria-label="Chọn nhanh điểm từ 1 đến 10"></div>
+            <input id="rating" class="input-rating" type="number" min="1" max="10" step="1" value="8" aria-label="Nhập điểm đánh giá từ 1 đến 10">
+          </div>
+        </div>
+
+        <div class="review-field">
+          <label for="content">Nhận xét của bạn</label>
+          <textarea id="content" aria-label="Cảm nhận của bạn về game" placeholder="Chia sẻ trải nghiệm, điểm mạnh/yếu hoặc mẹo chơi tựa game này..."></textarea>
+        </div>
+
+        <p class="error" id="err" role="alert"></p>
+        <p class="success" id="ok" role="status"></p>
+        <button id="send" type="submit">Gửi đánh giá</button>
+      </form>
+
+      <div class="section-header">
+        <h3 id="reviewsListHeading" class="section-title">Nhận xét từ thành viên</h3>
+        <span id="reviewsCountMeta" class="muted mono-meta"></span>
+      </div>
+      <div id="reviews" aria-live="polite">
+        <p class="muted">Đang tải đánh giá...</p>
+      </div>
+    </section>
+  </div>
+</main>
+<script src="/js/common.js"></script>
+<script src="/js/game-detail.js"></script>
+</body>
+</html>

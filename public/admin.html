@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Quản trị - GameHub</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<nav id="nav"></nav>
+<main>
+  <header class="page-head">
+    <div>
+      <h1>Trang quản trị</h1>
+      <p class="page-head-sub">Quản lý thư viện trò chơi, tài khoản thành viên, bài viết và bình luận cộng đồng.</p>
+    </div>
+  </header>
+
+  <section class="admin-stats" aria-label="Thống kê quản trị">
+    <div class="stat-card"><div class="stat-label">Tổng số Game</div><div class="stat-value" id="statAdminGames">—</div></div>
+    <div class="stat-card"><div class="stat-label">Tài khoản</div><div class="stat-value" id="statAdminUsers">—</div></div>
+    <div class="stat-card"><div class="stat-label">Bài viết</div><div class="stat-value" id="statAdminPosts">—</div></div>
+    <div class="stat-card"><div class="stat-label">Bình luận</div><div class="stat-value" id="statAdminComments">—</div></div>
+  </section>
+
+  <p class="error" id="adminAlert" role="alert"></p>
+
+  <div class="admin-shell">
+    <aside class="admin-sidebar" role="tablist" aria-label="Danh mục quản trị">
+      <button type="button" id="tab-games" class="admin-tab active" role="tab" aria-selected="true" aria-controls="panel-games" data-admin-tab="games">
+        <span>Game &amp; Thêm mới</span>
+        <span class="admin-tab-count" id="tabGamesCount">0</span>
+      </button>
+      <button type="button" id="tab-users" class="admin-tab" role="tab" aria-selected="false" aria-controls="panel-users" data-admin-tab="users">
+        <span>Tài khoản</span>
+        <span class="admin-tab-count" id="tabUsersCount">0</span>
+      </button>
+      <button type="button" id="tab-posts" class="admin-tab" role="tab" aria-selected="false" aria-controls="panel-posts" data-admin-tab="posts">
+        <span>Bài viết</span>
+        <span class="admin-tab-count" id="tabPostsCount">0</span>
+      </button>
+      <button type="button" id="tab-comments" class="admin-tab" role="tab" aria-selected="false" aria-controls="panel-comments" data-admin-tab="comments">
+        <span>Bình luận</span>
+        <span class="admin-tab-count" id="tabCommentsCount">0</span>
+      </button>
+    </aside>
+
+    <div class="admin-workspace">
+      <section id="panel-games" class="admin-panel" role="tabpanel" aria-labelledby="tab-games">
+        <div class="card admin-panel-card">
+          <h2>Thêm game mới</h2>
+          <form id="addGameForm" novalidate>
+            <div class="admin-form-grid">
+              <div class="field-group field-name">
+                <label for="gname">Tên game *</label>
+                <input id="gname" aria-label="Tên game bắt buộc" placeholder="Ví dụ: Hollow Knight: Silksong" required>
+              </div>
+              <div class="field-group">
+                <label for="ggenre">Thể loại *</label>
+                <input id="ggenre" aria-label="Thể loại bắt buộc" placeholder="Ví dụ: RPG, Action" required>
+              </div>
+              <div class="field-group">
+                <label for="gplatform">Nền tảng *</label>
+                <input id="gplatform" aria-label="Nền tảng bắt buộc" placeholder="Ví dụ: PC, PlayStation" required>
+              </div>
+              <div class="field-group">
+                <label for="gyear">Năm phát hành</label>
+                <input id="gyear" type="number" min="1970" max="2035" aria-label="Năm phát hành từ 1970 đến 2035" placeholder="2026">
+              </div>
+            </div>
+            <div class="field-group">
+              <label for="gdesc">Mô tả ngắn</label>
+              <textarea id="gdesc" aria-label="Mô tả ngắn về trò chơi" placeholder="Mô tả ngắn về nội dung và điểm nổi bật của trò chơi..."></textarea>
+            </div>
+            <p class="error" id="err" role="alert"></p>
+            <p class="success" id="ok" role="status"></p>
+            <button id="addGame" type="submit">Thêm game</button>
+          </form>
+        </div>
+
+        <div class="card admin-panel-card">
+          <h2>Danh sách Game (<span id="gamesCount">0</span>)</h2>
+          <div class="table-wrap"><table id="games"></table></div>
+        </div>
+      </section>
+
+      <section id="panel-users" class="admin-panel" role="tabpanel" aria-labelledby="tab-users" hidden>
+        <div class="card admin-panel-card">
+          <h2>Tài khoản người dùng (<span id="usersCount">0</span>)</h2>
+          <div class="table-wrap"><table id="users"></table></div>
+        </div>
+      </section>
+
+      <section id="panel-posts" class="admin-panel" role="tabpanel" aria-labelledby="tab-posts" hidden>
+        <div class="card admin-panel-card">
+          <h2>Quản lý bài viết (<span id="postsCount">0</span>)</h2>
+          <div class="table-wrap"><table id="adminPosts"></table></div>
+        </div>
+      </section>
+
+      <section id="panel-comments" class="admin-panel" role="tabpanel" aria-labelledby="tab-comments" hidden>
+        <div class="card admin-panel-card">
+          <h2>Quản lý bình luận (<span id="commentsCount">0</span>)</h2>
+          <div class="table-wrap"><table id="adminComments"></table></div>
+        </div>
+      </section>
+    </div>
+  </div>
+</main>
+<script src="/js/common.js"></script>
+<script src="/js/admin.js"></script>
+</body>
+</html>

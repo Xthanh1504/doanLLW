@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2B0918"/>
+      <stop offset="55%" stop-color="#4C1024"/>
+      <stop offset="100%" stop-color="#140D22"/>
+    </linearGradient>
+    <radialGradient id="fire" cx="50%" cy="55%" r="50%">
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.6"/>
+      <stop offset="60%" stop-color="#FB923C" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#0F0F23" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <circle cx="320" cy="190" r="185" fill="url(#fire)"/>
+  <path d="M60 360 L105 140 L150 360 Z" fill="#180A18"/>
+  <path d="M490 360 L540 120 L595 360 Z" fill="#180A18"/>
+  <polygon points="320,66 364,178 320,270 276,178" fill="#F43F5E" fill-opacity="0.22" stroke="#FB7185" stroke-width="2.5"/>
+  <line x1="320" y1="66" x2="320" y2="270" stroke="#FBBF24" stroke-width="2"/>
+  <path d="M235 182 L405 182" stroke="#FDA4AF" stroke-width="2" stroke-dasharray="6 6"/>
+  <circle cx="190" cy="105" r="3" fill="#FBBF24" opacity="0.8"/>
+  <circle cx="445" cy="95" r="2.5" fill="#FB7185" opacity="0.8"/>
+</svg>

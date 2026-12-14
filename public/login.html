@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Đăng nhập - GameHub</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<nav id="nav"></nav>
+<main class="main--auth">
+  <section class="card auth-card" aria-labelledby="title">
+    <div class="auth-tabs" role="tablist" aria-label="Chế độ tài khoản">
+      <button type="button" id="tabLogin" class="auth-tab active" role="tab" aria-selected="true">Đăng nhập</button>
+      <button type="button" id="tabRegister" class="auth-tab" role="tab" aria-selected="false">Đăng ký</button>
+    </div>
+
+    <h1 id="title">Đăng nhập</h1>
+    <p id="authSubtitle" class="auth-subtitle">Đăng nhập để chấm điểm trò chơi, đăng bài viết và bình luận cùng cộng đồng.</p>
+
+    <form id="authForm" novalidate>
+      <div class="field-group">
+        <label for="username">Tên đăng nhập</label>
+        <input id="username" class="full-width" autocomplete="username" aria-label="Tên đăng nhập từ 3 đến 30 ký tự" placeholder="Nhập tên đăng nhập (3–30 ký tự)" required>
+      </div>
+
+      <div class="field-group">
+        <label for="password">Mật khẩu</label>
+        <input id="password" class="full-width" type="password" autocomplete="current-password" aria-label="Mật khẩu tối thiểu 6 ký tự" placeholder="Tối thiểu 6 ký tự" required>
+      </div>
+
+      <p class="error" id="err" role="alert"></p>
+      <button id="submit" type="submit" class="full-width">Đăng nhập</button>
+    </form>
+
+    <p class="muted auth-switch">
+      <a href="/login.html?mode=register" id="toggle">Chưa có tài khoản? Đăng ký ngay</a>
+    </p>
+  </section>
+</main>
+<script src="/js/common.js"></script>
+<script src="/js/login.js"></script>
+</body>
+</html>
